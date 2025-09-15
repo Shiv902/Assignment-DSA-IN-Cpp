@@ -1,0 +1,25 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int age;
+
+    // Ask user for their age
+    cout << "Enter your age: ";
+    cin >> age;
+
+    // Classify age group
+    if (age < 0) {
+        cout << "Invalid age entered." << endl;
+    } else if (age <= 12) {
+        cout << "You are a Child." << endl;
+    } else if (age <= 19) {
+        cout << "You are a Teenager." << endl;
+    } else if (age <= 40) {
+        cout << "You are an Adult." << endl;
+    } else {
+        cout << "You are a Senior." << endl;
+    }
+
+    return 0;
+}
